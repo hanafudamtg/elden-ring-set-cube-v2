@@ -2,7 +2,7 @@
 
 **What's new in V2**
 - All 85 rares and mythics are **full art**: the original art is kept, AI outpainting extends it to the card edges.
-- **New painted art for 82 cards**, mostly ones that used in-game screenshots (AI-assisted, based on the original images).
+- **In-game screenshots transformed into art**: 81 cards that used in-game screenshots or trailer stills now have painted art. AI image tools turned each original screenshot into a painting of the same scene. Patches also gets new art.
 - An **Elden Ring set symbol** on every card, replacing the card maker's wrench icon.
 - **Set code and collector numbers** on every card: ELD 001 to 267, with a rarity letter.
 - **Real names on CubeCobra**: custom cards instead of stand-in Magic cards, and the 20 mythics are marked mythic.

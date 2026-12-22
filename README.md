@@ -106,8 +106,8 @@ The art of every rare (65) and mythic (20) now fills the whole card, behind the 
 
 </details>
 
-### 2. New art for 82 cards
-In V1, 76 of these cards used in-game screenshots as art and 5 used trailer stills or 3D renders. V2 gives them painted art, made with AI image tools starting from the original image so the scene stays the same. Patches, the Untethered also gets new art. Cards with fan art or concept art keep their art, including Sir Moore and Warrior Jar, as do five of the screenshot cards.
+### 2. In-game screenshots transformed into art (82 cards)
+In V1, 76 cards used in-game screenshots as their art and 5 used trailer stills or 3D renders. V2 transforms each of these images into painted art with AI image tools. Each painting starts from the original screenshot, so the scene, the pose and the composition stay the same. Patches, the Untethered also gets new art. Cards with fan art or concept art keep their art, including Sir Moore and Warrior Jar, as do five of the screenshot cards.
 
 <details><summary>The 82 cards with new art</summary>
 
